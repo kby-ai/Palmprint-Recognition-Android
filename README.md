@@ -107,9 +107,9 @@ The main screen follows the <Face Attribute SDK>(https://github.com/kby-ai/FaceA
 
 The camera screen follows 1080 x 1920 frames, torch, center focus, palm outline and progress ring. For each frame:
 
-1. MediaPipe looks for a hand. Frames without a hand are skipped.
+1. `MediaPipe` looks for a hand. Frames without a hand are skipped.
 2. The `SDK` finds the palm and aligns it. The detection confidence must be at least `0.8`.
 3. The `SDK` extracts the template.
-   - Capture: the best score of all enrolled palms must be above `0.65`.
-   - Identify: two frames in a row must match each other. This rejects blurred frames.</br>
-Enrolled palms are kept in memory and are lost when the app closes.
+   - `Capture`: the best score of all enrolled palms must be above `0.65`.</br>
+     Enrolled palms are kept in memory and are lost when the app closes.</br>
+   - `Identify`: two frames in a row must match each other. This rejects blurred frames.
