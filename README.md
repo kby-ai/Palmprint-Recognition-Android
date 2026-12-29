@@ -44,23 +44,14 @@ We have built `palm print` recognition on `Android` native platform by applying 
 
 ## Performance Video
 
-You can visit our YouTube video [here](https://www.youtube.com/watch?v=HpDggnWsG1c) to see how well our demo app works.</br></br>
-[![Face Recognition Android](https://img.youtube.com/vi/HpDggnWsG1c/0.jpg)](https://www.youtube.com/watch?v=HpDggnWsG1c)
+You can visit our YouTube video [here](https://www.youtube.com/watch?v=Z8mIbdopAjc) to see how well our demo app works.</br>
+[![Palm Recognition Android](https://img.youtube.com/vi/Z8mIbdopAjc/0.jpg)](https://www.youtube.com/watch?v=Z8mIbdopAjc)
 
 ## SDK License
-This project demonstrates `KBY-AI`'s `Palmprint Recognition Server SDK`, which requires a license per machine.
-
-- The code below shows how to use the license: https://github.com/kby-ai/Palmprint-Recognition-Docker/blob/08fd964ef12e01754e16d1fbdd061e1ad24ea26a/app.py#L40-L45
-
-- To request the license, please provide us with the `machine code` obtained from the `getMachineCode` function.
-
-#### Please contact us:</br>
+- The code below shows how to use the license: https://github.com/kby-ai/FaceRecognition-Android/blob/5fe18bcd2b9090354e7474dd95c014f50d3dd4db/app/src/main/java/com/kbyai/facerecognition/MainActivity.kt#L33-L43
+- To request a license, please contact us:</br>
 🧙`Email:` contact@kby-ai.com</br>
 🧙`Telegram:` [@kbyaisupport](https://t.me/kbyaisupport)</br>
 🧙`WhatsApp:` [+1 (334) 840-2323](https://wa.me/+13348402323)</br>
 🧙`Discord:` [KBY-AI Community](https://discord.gg/dRQgmnEDR)</br>
 
-## Performance Video
-
-You can visit our YouTube video [here](https://www.youtube.com/watch?v=Z8mIbdopAjc) to see how well our demo app works.</br>
-[![Palm Recognition Android](https://img.youtube.com/vi/Z8mIbdopAjc/0.jpg)](https://www.youtube.com/watch?v=Z8mIbdopAjc)
