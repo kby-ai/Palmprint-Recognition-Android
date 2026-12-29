@@ -6,58 +6,168 @@
     android:layout_height="match_parent"
     tools:context=".MainActivity">
 
-    <RelativeLayout
+    <TextView
+        android:id="@+id/textTitle"
         android:layout_width="match_parent"
-        android:layout_height="match_parent">
+        android:layout_height="48dp"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:text="@string/title"
+        android:textAppearance="@style/TextAppearance.AppCompat.Large"
+        app:layout_constraintTop_toTopOf="parent" />
 
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardBrand"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginRight="16dp"
+        app:cardCornerRadius="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textTitle">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/imageNotice"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_alignParentStart="true"
+                android:layout_alignParentTop="true"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="16dp"
+                app:srcCompat="@drawable/ic_tip"
+                tools:ignore="ContentDescription" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginRight="10dp"
+                android:layout_marginBottom="16dp"
+                android:layout_toRightOf="@+id/imageNotice"
+                android:text="@string/brand" />
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+
+    <LinearLayout
+        android:id="@+id/lytButtons1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@+id/cardBrand">
 
         <Button
-            android:id="@+id/btnRegister"
-            android:layout_width="160dp"
-            android:layout_height="80dp"
-            android:layout_marginTop="30dp"
-            android:layout_centerHorizontal="true"
-            android:text="Palm Register" />
+            android:id="@+id/buttonEnroll"
+            style="@style/Widget.Material3.ExtendedFloatingActionButton.Icon.Primary"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_marginRight="10dp"
+            android:layout_weight="0.5"
+            android:enabled="false"
+            android:text="@string/enroll"
+            app:icon="@drawable/ic_register" />
 
         <Button
-            android:id="@+id/btnVerify"
-            android:layout_width="160dp"
-            android:layout_height="80dp"
-            android:layout_below="@+id/btnRegister"
-            android:layout_marginTop="30dp"
-            android:layout_centerHorizontal="true"
-            android:text="Palm Verify" />
+            android:id="@+id/buttonIdentify"
+            style="@style/Widget.Material3.ExtendedFloatingActionButton.Icon.Primary"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_marginLeft="10dp"
+            android:layout_weight="0.5"
+            android:enabled="false"
+            android:text="@string/identify"
+            app:icon="@drawable/ic_person_search" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/lytButtons2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginRight="16dp"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@+id/lytButtons1">
 
         <Button
-            android:id="@+id/btnWriterRegister"
-            android:layout_width="160dp"
-            android:layout_height="80dp"
-            android:layout_below="@+id/btnVerify"
-            android:layout_marginTop="30dp"
-            android:layout_centerHorizontal="true"
-            android:text="Writer Register"
-            android:visibility="invisible"/>
+            android:id="@+id/buttonCapture"
+            style="@style/Widget.Material3.ExtendedFloatingActionButton.Icon.Primary"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_marginRight="10dp"
+            android:layout_weight="0.5"
+            android:enabled="false"
+            android:text="@string/capture"
+            app:icon="@drawable/ic_capture" />
 
         <Button
-            android:id="@+id/btnWriterVerify"
-            android:layout_width="160dp"
-            android:layout_height="80dp"
-            android:layout_below="@+id/btnWriterRegister"
-            android:layout_marginTop="30dp"
-            android:layout_centerHorizontal="true"
-            android:text="Writer Verify"
-            android:visibility="invisible"/>
+            android:id="@+id/buttonAbout"
+            style="@style/Widget.Material3.ExtendedFloatingActionButton.Icon.Primary"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_marginLeft="10dp"
+            android:layout_weight="0.5"
+            android:text="@string/about"
+            app:icon="@drawable/ic_about" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/lytBrand"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <ImageView
+            android:id="@+id/imageBrand"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:contentDescription="@string/company"
+            app:srcCompat="@drawable/ic_kby" />
 
         <TextView
-            android:id="@+id/txtState"
-            android:layout_width="match_parent"
-            android:layout_height="40dp"
-            android:layout_marginBottom="30dp"
-            android:textAlignment="center"
-            android:layout_centerHorizontal="true"
-            android:layout_alignParentBottom="true"
-            android:textSize="25dp"/>
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:text="@string/company"
+            android:textColor="@color/md_theme_dark_onSurfaceVariant" />
+    </LinearLayout>
 
-    </RelativeLayout>
+    <ListView
+        android:id="@+id/listPerson"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        android:divider="@null"
+        android:dividerHeight="0dp"
+        app:layout_constraintBottom_toTopOf="@+id/lytBrand"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/lytButtons2" />
+
+    <TextView
+        android:id="@+id/textWarning"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:background="@color/md_theme_dark_error"
+        android:gravity="center"
+        android:textColor="@color/md_theme_dark_onError"
+        android:textSize="14sp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@+id/listPerson"
+        app:layout_constraintEnd_toEndOf="@+id/listPerson"
+        app:layout_constraintStart_toStartOf="@+id/listPerson"
+        app:layout_constraintTop_toTopOf="@+id/listPerson" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

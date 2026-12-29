@@ -1,3 +1,37 @@
 <resources>
-    <string name="app_name">PalmDemo</string>
+    <string name="app_name">Palm Print</string>
+    <string name="title">Palm Print</string>
+    <string name="brand">KBY-AI offers SDKs for face recognition, liveness detection, and id document recognition.</string>
+    <string name="enroll">Enroll</string>
+    <string name="identify">Identify</string>
+    <string name="capture">Capture</string>
+    <string name="about">About</string>
+    <string name="company">KBY-AI Technology</string>
+    <string name="select_picture">Select Picture</string>
+    <string name="loading">Loading…</string>
+
+    <string name="invalid_license">Invalid license!</string>
+    <string name="invalid_app_id">The license is not for %1$s!</string>
+    <string name="license_expired">License expired!</string>
+    <string name="not_activated">Not activated!</string>
+    <string name="init_error">Init error!</string>
+
+    <string name="camera_required">The camera permission is required</string>
+    <string name="camera_error">Cannot open the camera</string>
+    <string name="enroll_first">Enroll a palm first</string>
+    <string name="no_palm">No palm detected!</string>
+    <string name="image_error">Cannot read the image</string>
+    <string name="palm_enrolled">Palm enrolled!</string>
+    <string name="registered">Register succeed! %1$s</string>
+    <string name="verified">Verify succeed! ID: %1$s (%2$.2f)</string>
+
+    <string name="hold_still">Hold still</string>
+    <string name="score">Score: %1$.2f</string>
+
+    <string name="about_title">About KBY-AI</string>
+    <string name="about_text">KBY-AI offers SDKs for face recognition, liveness detection, and id document recognition.\n\nOur expertise lies in machine learning, with a focus on computer vision technologies such as license plate recognition, super resolution, image segmentation, palm vein/print recognition, and object detection.\n\nOur experienced team is skilled in developing deep learning products, improving their accuracy, and optimizing their speed on mobile and embedded devices.\n\nWe are actively seeking opportunities to develop machine learning technologies and also offer Android/iOS app development and web application development services.\n\n\nPlease contact us:</string>
+    <string name="contact_email">Email: contact@kby-ai.com</string>
+    <string name="contact_telegram">Telegram: @kbyaisupport</string>
+    <string name="contact_whatsapp">WhatsApp: +13348402323</string>
+    <string name="contact_github">Github: https://github.com/kby-ai</string>
 </resources>

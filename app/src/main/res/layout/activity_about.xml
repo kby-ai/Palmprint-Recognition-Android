@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="24dp">
+
+        <TextView
+            android:id="@+id/txtTitle"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:text="@string/about_title"
+            android:textAppearance="@style/TextAppearance.AppCompat.Large"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/txtAbout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginRight="16dp"
+            android:gravity="center_vertical|left"
+            android:text="@string/about_text"
+            app:layout_constraintTop_toBottomOf="@+id/txtTitle" />
+
+        <ImageView
+            android:id="@+id/imageEmail"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_marginLeft="24dp"
+            android:layout_marginTop="8dp"
+            android:contentDescription="@null"
+            android:tint="@color/md_theme_dark_primary"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/txtAbout"
+            app:srcCompat="@drawable/ic_email" />
+
+        <TextView
+            android:id="@+id/txtMail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="8dp"
+            android:text="@string/contact_email"
+            app:layout_constraintBottom_toBottomOf="@id/imageEmail"
+            app:layout_constraintStart_toEndOf="@id/imageEmail"
+            app:layout_constraintTop_toTopOf="@id/imageEmail" />
+
+        <ImageView
+            android:id="@+id/imageTelegram"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_marginLeft="24dp"
+            android:layout_marginTop="8dp"
+            android:contentDescription="@null"
+            android:tint="@color/md_theme_dark_primary"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/imageEmail"
+            app:srcCompat="@drawable/ic_telegram" />
+
+        <TextView
+            android:id="@+id/txtTelegram"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="8dp"
+            android:text="@string/contact_telegram"
+            app:layout_constraintBottom_toBottomOf="@id/imageTelegram"
+            app:layout_constraintStart_toEndOf="@id/imageTelegram"
+            app:layout_constraintTop_toTopOf="@id/imageTelegram" />
+
+        <ImageView
+            android:id="@+id/imageWhatsApp"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_marginLeft="24dp"
+            android:layout_marginTop="8dp"
+            android:contentDescription="@null"
+            android:tint="@color/md_theme_dark_primary"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/imageTelegram"
+            app:srcCompat="@drawable/ic_whatsapp" />
+
+        <TextView
+            android:id="@+id/txtWhatsapp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="8dp"
+            android:text="@string/contact_whatsapp"
+            app:layout_constraintBottom_toBottomOf="@id/imageWhatsApp"
+            app:layout_constraintStart_toEndOf="@id/imageWhatsApp"
+            app:layout_constraintTop_toTopOf="@id/imageWhatsApp" />
+
+        <ImageView
+            android:id="@+id/imageGithub"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_marginLeft="24dp"
+            android:layout_marginTop="8dp"
+            android:contentDescription="@null"
+            android:tint="@color/md_theme_dark_primary"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/imageWhatsApp"
+            app:srcCompat="@drawable/ic_github" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="8dp"
+            android:autoLink="web"
+            android:text="@string/contact_github"
+            app:layout_constraintBottom_toBottomOf="@id/imageGithub"
+            app:layout_constraintStart_toEndOf="@id/imageGithub"
+            app:layout_constraintTop_toTopOf="@id/imageGithub" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

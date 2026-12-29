@@ -3,7 +3,6 @@ pluginManagement {
         google()
         mavenCentral()
         gradlePluginPortal()
-        jcenter()
     }
 }
 dependencyResolutionManagement {
@@ -11,10 +10,10 @@ dependencyResolutionManagement {
     repositories {
         google()
         mavenCentral()
-        jcenter()
     }
 }
-rootProject.name = "FingerDemo"
+rootProject.name = "PalmDemo"
 include ':app'
-include ':openCVLibrary3414'
+//include ':palmsdk'
+include ':libpalmsdk'
 include ':ringprogresslibrary'
