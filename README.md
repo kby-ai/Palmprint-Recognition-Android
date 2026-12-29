@@ -48,7 +48,7 @@ You can visit our YouTube video [here](https://www.youtube.com/watch?v=Z8mIbdopA
 [![Palm Recognition Android](https://img.youtube.com/vi/Z8mIbdopAjc/0.jpg)](https://www.youtube.com/watch?v=Z8mIbdopAjc)
 
 ## SDK License
-- The code below shows how to use the license: https://github.com/kby-ai/FaceRecognition-Android/blob/5fe18bcd2b9090354e7474dd95c014f50d3dd4db/app/src/main/java/com/kbyai/facerecognition/MainActivity.kt#L33-L43
+- The code below shows how to use the license: https://github.com/kby-ai/Palmprint-Recognition-Android/blob/c60738c19e6061c718e9039224c6b1718add79ee/app/src/main/java/com/kbyai/palmdemo/MainActivity.kt#L163-L170
 - To request a license, please contact us:</br>
 🧙`Email:` contact@kby-ai.com</br>
 🧙`Telegram:` [@kbyaisupport](https://t.me/kbyaisupport)</br>
