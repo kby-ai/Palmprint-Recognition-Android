@@ -26,10 +26,10 @@ We have built `palm print` recognition on `Android` native platform by applying 
 ### ◾PalmRecognitionSDK Product List
   | No.      | Repository | SDK Details | Status |
   |------------------|------------------|------------------|------------------|
-  | ➡️        | <b>[Palmprint Recognition - Linux](https://github.com/kby-ai/Palmprint-Recognition-Linux)</b>    | <b>Palmprint Comparison Linux SDK</b> | <b>Available</b> |
+  | 1        | [Palmprint Recognition - Linux](https://github.com/kby-ai/Palmprint-Recognition-Linux)    | Palmprint Comparison Linux SDK | Available |
   | 2        | [Palmprint Recognition - Docker](https://hub.docker.com/r/kbyai/palmprint-recognition)    | Palmprint Comparison Docker Image | Available |
   | 3        | [Palmvein Recognition - Linux](https://github.com/kby-ai/Palmvein-Recognition-Docker)    | Palmvein Comparison Linux SDK | Available |
-  | 4        | [Palmprint Recognition - Android](https://github.com/kby-ai/Palmprint-Recognition-Android)    | Palmprint Comparison Android SDK | Available |
+  | ➡️        | <b>[Palmprint Recognition - Android](https://github.com/kby-ai/Palmprint-Recognition-Android)</b>    | <b>Palmprint Comparison Android SDK </b>| <b>Available</b> |
   | 5        | [Palmvein Recognition - Docker](https://hub.docker.com/r/kbyai/palmvein-recognition)    | Palmvein Comparison Docker Image | Available |
 
 > To get more products, please visit products [here](https://github.com/kby-ai):<br/>
@@ -55,3 +55,61 @@ You can visit our YouTube video [here](https://www.youtube.com/watch?v=Z8mIbdopA
 🧙`WhatsApp:` [+1 (334) 840-2323](https://wa.me/+13348402323)</br>
 🧙`Discord:` [KBY-AI Community](https://discord.gg/dRQgmnEDR)</br>
 
+## About SDK
+
+### 1. Set up
+1. Copy the SDK (`libpalmsdk` folder) to the `root` folder in your project.
+
+2. Add SDK to the project in `settings.gradle`.
+```bash
+include ':libpalmsdk'
+```
+
+3. Add dependency to your `build.gradle`.
+```bash
+implementation project(path: ':libpalmsdk')
+```
+
+### 2. Using an SDK
+
+```java
+int ret = PalmSDK.setActivation(license);              // 0 = success
+if (ret == PalmSDK.SDK_SUCCESS) ret = PalmSDK.init(getAssets());
+
+PalmResult palm = PalmSDK.palmDetection(bitmap);       // null = no usable palm
+byte[] template = PalmSDK.templateExtraction(palm);    // 512 bytes
+float score = PalmSDK.similarityCalculation(template, registeredTemplate);
+boolean match = score > PalmSDK.MATCH_THRESHOLD;       // 0.65
+```
+Call these functions on a background thread. Use upright color images that are not mirrored.
+`PalmSDK.yuv2Bitmap` converts NV21 camera frames.
+If activation is successful, the return value will be `SDK_SUCCESS`. Otherwise, an error value will be returned.
+
+| Code | Meaning |
+| --- | --- |
+| 0 | Success |
+| -1 | Invalid license, or a license for another product |
+| -2 | The license is for another application ID |
+| -3 | License expired |
+| -4 | `init` was called without a successful activation |
+| -5 | The models could not be loaded |
+
+### 3. How the demo is used
+
+The main screen follows the <Face Attribute SDK>(https://github.com/kby-ai/FaceAttribute-Android) demo.
+
+| Button | Action |
+| --- | --- |
+| Enroll | Picks a palm photo from the gallery and adds it to the list |
+| Identify | Verifies a palm from the back camera against the enrolled list |
+| Capture | Registers a palm with the back camera, then shows it in the list |
+| About | Shows the KBY-AI description and contacts |
+
+The camera screen follows 1080 x 1920 frames, torch, center focus, palm outline and progress ring. For each frame:
+
+1. MediaPipe looks for a hand. Frames without a hand are skipped.
+2. The `SDK` finds the palm and aligns it. The detection confidence must be at least `0.8`.
+3. The `SDK` extracts the template.
+   - Capture: two frames in a row must match each other. This rejects blurred frames.
+   - Identify: the best score of all enrolled palms must be above `0.65`.
+Enrolled palms are kept in memory and are lost when the app closes.
