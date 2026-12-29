@@ -47,6 +47,14 @@ We have built `palm print` recognition on `Android` native platform by applying 
 You can visit our YouTube video [here](https://www.youtube.com/watch?v=Z8mIbdopAjc) to see how well our demo app works.</br>
 [![Palm Recognition Android](https://img.youtube.com/vi/Z8mIbdopAjc/0.jpg)](https://www.youtube.com/watch?v=Z8mIbdopAjc)
 
+## Screenshots
+<p float="left">
+  <img src="https://github.com/user-attachments/assets/976b144e-78e9-4544-b8ab-f293ae29ff6e" width=200/>
+  <img src="https://github.com/user-attachments/assets/82e6af88-396f-428b-ba01-aa08e8aa8c1f" width=200/>
+  <img src="https://github.com/user-attachments/assets/b9cc0535-aae8-46e2-82c3-6a82382fc0e6" width=200/>
+  <img src="https://github.com/user-attachments/assets/33a15cd2-5055-4ddd-ba93-dac18a9de541" width=200/>
+</p>
+
 ## SDK License
 - The code below shows how to use the license: https://github.com/kby-ai/Palmprint-Recognition-Android/blob/c60738c19e6061c718e9039224c6b1718add79ee/app/src/main/java/com/kbyai/palmdemo/MainActivity.kt#L163-L170
 - To request a license, please contact us:</br>
