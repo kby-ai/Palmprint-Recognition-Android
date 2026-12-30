@@ -29,7 +29,7 @@ We have built `palm print` recognition on `Android` native platform by applying 
   | 1        | [Palmprint Recognition - Linux](https://github.com/kby-ai/Palmprint-Recognition-Linux)    | Palmprint Comparison Linux SDK | Available |
   | 2        | [Palmprint Recognition - Docker](https://hub.docker.com/r/kbyai/palmprint-recognition)    | Palmprint Comparison Docker Image | Available |
   | 3        | [Palmvein Recognition - Linux](https://github.com/kby-ai/Palmvein-Recognition-Docker)    | Palmvein Comparison Linux SDK | Available |
-  | ➡️        | <b>[Palmprint Recognition - Android](https://github.com/kby-ai/Palmprint-Recognition-Android)</b>    | <b>Palmprint Comparison Android SDK</b> | <b>Available</b></b> |
+  | ➡️        | <b>[Palmprint Recognition - Android](https://github.com/kby-ai/Palmprint-Recognition-Android)</b>    | <b>Palmprint Comparison Android SDK</b> | <b>Available</b> |
   | 5        | [Palmprint Recognition - iOS](https://github.com/kby-ai/Palmprint-Recognition-iOS)    | Palmprint Comparison iOS SDK | Available |
   | 6        | [Palmvein Recognition - Docker](https://hub.docker.com/r/kbyai/palmvein-recognition)    | Palmvein Comparison Docker Image | Available |
 
